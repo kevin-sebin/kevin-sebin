@@ -27,7 +27,7 @@ Strong foundation in Python and hands-on experience with FastAPI, SQLAlchemy, My
 
 Currently researching **LLM inference optimization**, exploring KV cache eviction strategies, memory-efficient attention mechanisms, and techniques to reduce inference latency and computational overhead.
 
-Currently targeting **Software Development Engineer (SDE-1) roles**.
+Currently targeting **Software Development Engineer Intern and Software Development Engineer (SDE-1) roles**.
 
 ---
 
