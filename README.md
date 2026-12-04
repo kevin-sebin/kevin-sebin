@@ -1,7 +1,7 @@
 <h1 align="center">Kevin Sebin</h1>
 
 <p align="center">
-  <b>Software Engineer Aspirant · Backend Developer · ML/LLM Researcher</b><br/>
+  <b>Software Engineer · Backend Developer · ML/LLM Researcher</b><br/>
   B.E. Computer Science & Engineering · Sathyabama Institute of Science and Technology · 2027
 </p>
 
