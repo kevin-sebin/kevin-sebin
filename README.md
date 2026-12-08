@@ -1,24 +1,28 @@
 
-<!-- PROFILE HEADLINE -->
-<h2 align="center">Software Engineer · Backend Developer · ML/LLM Researcher</h2>
-
 <p align="center">
-  Building reliable software, exploring systems, and learning by shipping.
+  <img src="https://www.gitskins.com/api/section/hero?username=kevin-sebin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182797570%3Fv%3D4" alt="Kevin Sebin hero visual" />
 </p>
 
-<!-- ABOUT ME GRAPHIC -->
+<p align="center"><b>Kevin Sebin</b> · Software Engineer · Backend Developer · ML/LLM Researcher<br/>
+<sub>Building reliable software, exploring systems, and learning by shipping.</sub></p>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/about?username=kevin-sebin&theme=neon" alt="About Me" />
+  <a href="https://github.com/kevin-sebin">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/kevin-sebin">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/kevin_sebin">LeetCode</a>
 </p>
 
-<!-- ABOUT ME -->
-<p align="center">
-  Computer Science undergraduate focused on backend engineering, scalable
-  software systems, and distributed systems. Building API-driven applications
-  with Python, FastAPI, SQL, Redis, and cloud technologies, while exploring
-  ML/LLM research and inference optimization.
-</p>
+---
 
+## 👨‍💻 About Me
+
+Computer Science undergraduate focused on backend engineering, scalable software systems, and distributed systems.
+
+- 🔭 Building API-driven applications with Python and FastAPI.
+- ⚙️ Interested in backend architecture, databases, caching, and system design.
+- 🧠 Exploring Machine Learning, Deep Learning, and LLM inference optimization.
+- 🌱 Learning about distributed systems, cloud infrastructure, and performance engineering.
+- 💻 Enjoy solving DSA problems and contributing to open-source projects.
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=kevin-sebin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182797570%3Fv%3D4" alt="Kevin Sebin technology stack" />
