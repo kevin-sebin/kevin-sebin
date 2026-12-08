@@ -15,8 +15,8 @@
   <tr>
     <td align="center"><b>2</b><br><sub>Followers</sub></td>
     <td align="center"><b>14</b><br><sub>Repositories</sub></td>
-    <td align="center"><b>0</b><br><sub>Stars</sub></td>
-    <td align="center"><b>58</b><br><sub>Contributions</sub></td>
+    <td align="center"><b>1</b><br><sub>Stars</sub></td>
+    <td align="center"><b>874</b><br><sub>Contributions</sub></td>
   </tr>
 </table>
 </div>
@@ -40,16 +40,20 @@
 
 <img src="assets/highlights.svg" width="100%" alt="Highlights">
 
+<h3><a href="https://github.com/kevin-sebin/music_stream">music_stream</a></h3>
+<p>Music Stream is a full-stack music discovery and personal playlist app. Sign in with Google to manage your playlists, search for tracks, and play them through a responsive React interface.</p>
+<p><sub>JavaScript · ⭐ 1 · 0 forks</sub></p>
+
 ## Featured work
 
 <table>
   <tr>
-    <td width="55%"><img src="assets/featured.svg" width="100%" alt="DataStructures_and_Algorithms"></td>
+    <td width="55%"><img src="assets/featured.svg" width="100%" alt="music_stream"></td>
     <td valign="top">
-      <h3><a href="https://github.com/kevin-sebin/DataStructures_and_Algorithms">DataStructures_and_Algorithms</a></h3>
-      <p>repo of major data structures and algorithms</p>
-      <sub>Python · ⭐ 0 · 0 forks</sub>
-      <p><a href="https://github.com/kevin-sebin/DataStructures_and_Algorithms">View project →</a></p>
+      <h3><a href="https://github.com/kevin-sebin/music_stream">music_stream</a></h3>
+      <p>Music Stream is a full-stack music discovery and personal playlist app. Sign in with Google to manage your playlists, search for tracks, and play them through a responsive React interface.</p>
+      <sub>JavaScript · ⭐ 1 · 0 forks</sub>
+      <p><a href="https://github.com/kevin-sebin/music_stream">View project →</a></p>
     </td>
   </tr>
 </table>
@@ -59,19 +63,19 @@
 <table>
   <tr>
     <td valign="top" width="33%">
-      <h4><a href="https://github.com/kevin-sebin/DataStructures_and_Algorithms">DataStructures_and_Algorithms</a></h4>
-      <p>repo of major data structures and algorithms</p>
-      <sub>Python · ⭐ 0</sub>
-    </td>
-    <td valign="top" width="33%">
-      <h4><a href="https://github.com/kevin-sebin/digit_recognition">digit_recognition</a></h4>
-      <p>Project focusing on MNIST digit recognition using KNN classifier. MNIST digit greyscale images are converted to 1D dimensional arrays and applied KNN classifer to predict the digit</p>
-      <sub>Python · ⭐ 0</sub>
+      <h4><a href="https://github.com/kevin-sebin/music_stream">music_stream</a></h4>
+      <p>Music Stream is a full-stack music discovery and personal playlist app. Sign in with Google to manage your playlists, search for tracks, and play them through a responsive React interface.</p>
+      <sub>JavaScript · ⭐ 1</sub>
     </td>
     <td valign="top" width="33%">
       <h4><a href="https://github.com/kevin-sebin/emotion-detection-nlp">emotion-detection-nlp</a></h4>
       <p>Natural Language Processing project focused on classifying text into six core emotions: Sadness, Joy, Love, Anger, Fear, and Surprise. The solution leverages Recurrent Neural Networks and LSTM layers to capture emotional context in user input.</p>
       <sub>Python · ⭐ 0</sub>
+    </td>
+    <td valign="top" width="33%">
+      <h4><a href="https://github.com/kevin-sebin/otp_saas_backend">otp_saas_backend</a></h4>
+      <p>FastAPI-based OTP(SaaS) authentication service with email delivery, API-key security, and MySQL integration for scalable backend workflows.</p>
+      <sub>HTML · ⭐ 0</sub>
     </td>
   </tr>
 </table>

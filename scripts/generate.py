@@ -6,7 +6,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape as esc
 
 ROOT = Path(__file__).resolve().parent.parent
-CFG = json.loads((ROOT / "config.json").read_text())
+CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 A = ROOT / "assets"; A.mkdir(exist_ok=True)
 USER = CFG["username"]; TOKEN = os.environ.get("GITHUB_TOKEN")
 FONT = "'Segoe UI',-apple-system,Helvetica,Arial,sans-serif"
@@ -88,17 +88,17 @@ chips = [l for l, _ in D["langs"]][:4]
 if len(chips) < 4: chips.append("Markdown")
 cx, ch = 112, ""
 for c in chips:
-    cw = len(c)*6.4 + 22
-    ch += f'<rect x="{cx}" y="108" width="{cw}" height="20" rx="10" fill="#0a1f24" stroke="#2a8f86" stroke-opacity=".7"/>' + T(cx+cw/2, 122, c, 10, "#cdeeea", 600, "middle")
+    cw = len(c)*7.2 + 22
+    ch += f'<rect x="{cx}" y="108" width="{cw}" height="20" rx="10" fill="#0a1f24" stroke="#2a8f86" stroke-opacity=".7"/>' + T(cx+cw/2, 122, c, 11, "#cdeeea", 600, "middle")
     cx += cw + 8
 if D["avatar"]:
     av = f'<clipPath id="av"><circle cx="62" cy="75" r="32"/></clipPath><image href="data:image/png;base64,{D["avatar"]}" x="30" y="43" width="64" height="64" clip-path="url(#av)"/>'
 else:
     av = '<circle cx="62" cy="75" r="32" fill="#0a1f24"/>' + T(62, 84, "".join(p[0] for p in CFG["name"].split()[:2]).upper(), 24, "#5eead4", 700, "middle")
 head = av + '<circle cx="62" cy="75" r="33" fill="none" stroke="#34d3c0" stroke-width="2"/>'
-head += f'<rect x="112" y="22" width="{len(USER)*6+20}" height="16" rx="8" fill="#0a1f24" stroke="#2a8f86" stroke-opacity=".6"/>' + T(122, 33.5, "@"+USER, 9.5, "#5eead4", 600)
-head += T(112, 74, CFG["name"], 32, "#5eead4", 700) + T(112, 96, CFG["tagline"], 11.5, "#9fd6cf")
-head += ch + T(W-34, 66, fmt(D["stars"]), 32, "#5eead4", 700, "end") + T(W-34, 84, "TOTAL STARS", 9, "#7fb8b1", 600, "end", 'letter-spacing="2"')
+head += f'<rect x="112" y="22" width="{len(USER)*6.8+20}" height="18" rx="9" fill="#0a1f24" stroke="#2a8f86" stroke-opacity=".6"/>' + T(122, 35, "@"+USER, 10.5, "#5eead4", 600)
+head += T(112, 77, CFG["name"], 38, "#5eead4", 700) + T(112, 99, CFG["tagline"], 13, "#9fd6cf")
+head += ch + T(W-34, 66, fmt(D["stars"]), 36, "#5eead4", 700, "end") + T(W-34, 84, "TOTAL STARS", 10, "#7fb8b1", 600, "end", 'letter-spacing="2"')
 (A/"header.svg").write_text(svg(W, 150, head))
 
 # ---- highlights
@@ -165,7 +165,7 @@ vals = dict(CFG, followers=f'{D["followers"]:,}', repos=f'{D["repos"]:,}', stars
             links=links, focus=" · ".join(l for l, _ in D["langs"][:3]), selected=cells.rstrip("\n"),
             feat_name=feat["name"], feat_url=feat["url"], feat_desc=feat["desc"], feat_lang=feat["lang"],
             feat_stars=fmt(feat["stars"]), feat_forks=feat["forks"])
-t = (ROOT / "README.template.md").read_text()
+t = (ROOT / "README.template.md").read_text(encoding="utf-8")
 for k, v in vals.items(): t = t.replace("{{%s}}" % k, str(v))
-(ROOT / "README.md").write_text(t)
+(ROOT / "README.md").write_text(t, encoding="utf-8")
 print("Done")

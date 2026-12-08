@@ -40,6 +40,10 @@
 
 <img src="assets/highlights.svg" width="100%" alt="Highlights">
 
+<h3><a href="{{feat_url}}">{{feat_name}}</a></h3>
+<p>{{feat_desc}}</p>
+<p><sub>{{feat_lang}} · ⭐ {{feat_stars}} · {{feat_forks}} forks</sub></p>
+
 ## Featured work
 
 <table>

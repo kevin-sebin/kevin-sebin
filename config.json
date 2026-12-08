@@ -8,6 +8,10 @@
   "website": "",
   "building_text": "Final-year CSE student working on backend systems, DSA, and a semantic KV cache for LLM inference.",
   "principles": "Designed to make the work, momentum, and next conversation easy to find.",
-  "featured": "",
-  "selected": []
+  "featured": "music_stream",
+  "selected": [
+    "music_stream",
+    "otp_saas_backend",
+    "emotion-detection-nlp"
+  ]
 }
