@@ -1,65 +1,155 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Anthony Fu</h1>
 
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=antfu&theme=github-dark&mode=dark" alt="antfu's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=antfu&theme=nightowl&hide_border=true&cache_seconds=86400" alt="antfu's GitHub Streak" width="49%" />
+  <img src="https://www.gitskins.com/api/section/hero?username=kevin-sebin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182797570%3Fv%3D4" alt="Kevin Sebin hero visual" />
+</p>
+
+<p align="center"><b>Kevin Sebin</b> · Software Engineer · Backend Developer · ML/LLM Researcher<br/>
+<sub>Building reliable software, exploring systems, and learning by shipping.</sub></p>
+
+<p align="center">
+  <a href="https://github.com/kevin-sebin">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/kevin-sebin">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/kevin_sebin">LeetCode</a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+Computer Science undergraduate focused on backend engineering, scalable software systems, and distributed systems.
+
+- 🔭 Building API-driven applications with Python and FastAPI.
+- ⚙️ Interested in backend architecture, databases, caching, and system design.
+- 🧠 Exploring Machine Learning, Deep Learning, and LLM inference optimization.
+- 🌱 Learning about distributed systems, cloud infrastructure, and performance engineering.
+- 💻 Enjoy solving DSA problems and contributing to open-source projects.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=kevin-sebin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182797570%3Fv%3D4" alt="Kevin Sebin technology stack" />
+</p>
+
+<details open>
+<summary><b>📌 Top Projects</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=kevin-sebin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182797570%3Fv%3D4" alt="Kevin Sebin projects visual" />
+</p>
+
+- [Music Stream](https://github.com/kevin-sebin/music_stream) — Full-stack music streaming and playlist platform with FastAPI, React, MySQL, Redis, Google OAuth, and AWS S3.
+- [OTP SaaS Backend](https://github.com/kevin-sebin/otp_saas_backend) — API-first OTP generation and verification service with API-key authentication, customizable email templates, and a developer dashboard.
+- [Sathyabama Bus Tracker](https://github.com/kevin-sebin/sathyabama-bus-tracker) — Real-time university bus tracking system with FastAPI, Flutter, JWT authentication, and live location updates.
+- [Emotion Detection NLP](https://github.com/kevin-sebin/emotion-detection-nlp) — Six-class emotion classification using LSTM networks and pretrained GloVe embeddings, achieving approximately 91% validation accuracy.
+- [Servo MLP Optimization](https://github.com/kevin-sebin/servo-mlp-optimization) — Neural-network-based servo motor prediction and gradient-based parameter optimization.
+- [Data Structures & Algorithms](https://github.com/kevin-sebin/DataStructures_and_Algorithms) — Python implementations and problem-solving practice.
+
+</details>
+
+<details>
+<summary><b>🌐 Open Source Contributions</b></summary>
+<br/>
+
+- [Sherlock #3298](https://github.com/sherlock-project/sherlock/pull/3298) — Improved LeetCode profile detection by using GET requests to correctly identify Cloudflare WAF responses.
+- [Open Wearables #2168](https://github.com/the-momentum/open-wearables/pull/2168) — Preserved LF line endings for shell scripts to improve cross-platform compatibility.
+
+</details>
+
+<details>
+<summary><b>🧰 Tech Stack</b></summary>
+<br/>
+
+### Programming Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,sql" alt="Programming languages" />
+</p>
+
+### Backend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,postman" alt="Backend technologies" />
+</p>
+
+### Databases & Caching
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,sqlite" alt="Databases and caching" />
+</p>
+
+### Frontend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" alt="Frontend technologies" />
+</p>
+
+### Machine Learning & Deep Learning
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,keras,pytorch" alt="Machine learning technologies" />
+</p>
+
+### Cloud & DevOps
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" alt="Cloud and DevOps technologies" />
+</p>
+
+### Development Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,pycharm,postman,figma" alt="Development tools" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the Numbers</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=kevin-sebin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182797570%3Fv%3D4" alt="Kevin Sebin GitHub statistics" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=antfu&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=kevin-sebin&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Kevin Sebin GitHub streak" />
 </p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=antfu&theme=github-dark&mode=dark" alt="Anthony Fu's GitHub Trophies" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=kevin-sebin&theme=neon" alt="Kevin Sebin GitHub contribution activity" />
 </p>
+
+</details>
+
+<details>
+<summary><b>👋 Connect With Me</b></summary>
+<br/>
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=antfu&theme=github-dark&mode=dark" alt="antfu's Activity Graph" />
+  <a href="https://github.com/kevin-sebin">
+    <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/kevin-sebin">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" width="40" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://leetcode.com/u/kevin_sebin">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" width="40" alt="LeetCode"/>
+  </a>
 </p>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=kevin-sebin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182797570%3Fv%3D4" alt="Kevin Sebin social links" />
+</p>
 
+</details>
 
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=antfu&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=antfu&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=antfu&theme=github-dark&mode=dark" />
-</picture>
-
-
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Anthony Fu · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center">
+  <sub>Kevin Sebin · Generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+</p>
