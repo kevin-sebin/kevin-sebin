@@ -16,7 +16,7 @@
     <td align="center"><b>2</b><br><sub>Followers</sub></td>
     <td align="center"><b>14</b><br><sub>Repositories</sub></td>
     <td align="center"><b>1</b><br><sub>Stars</sub></td>
-    <td align="center"><b>874</b><br><sub>Contributions</sub></td>
+    <td align="center"><b>59</b><br><sub>Contributions</sub></td>
   </tr>
 </table>
 </div>
